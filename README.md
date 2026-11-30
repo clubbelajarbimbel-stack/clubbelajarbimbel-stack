@@ -1,6 +1,6 @@
 ## Hiiii!!!
 
-Aku [Nama], programmer dari [Kota]. Saat ini fokus di [bidang].
+Aku Daffa, sebuah junior programmer. Saat ini fokus di html.
 
 ## My Tools:
 - Visual Studio Code
@@ -12,8 +12,8 @@ Aku [Nama], programmer dari [Kota]. Saat ini fokus di [bidang].
 - PHP
 
 ## Fun Facts:
-- Fakta 1
-- Fakta 2
+- aku belajar coding sudah dari smp 6 tahun lalu
+- aku bisa html dan bisa manage sebuah data base dalam hal dasar
 
 ## Reach me with:
-- email@contoh.com
+- clubbelajarbimbel@contoh.com
